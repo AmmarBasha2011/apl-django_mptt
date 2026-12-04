@@ -1,0 +1,20 @@
+{
+  "name": "django_mptt",
+  "package": "django-mptt",
+  "version": "1.0.0",
+  "title": "مكتبة django_mptt — مكتبة mptt للغة APL للغة APL",
+  "description": "مكتبة mptt للغة APL. كلمات عربية للغة APL تلف حزمة mptt.",
+  "entry": "django_mptt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-mptt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_mptt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_mptt"
+}
